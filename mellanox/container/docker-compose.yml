@@ -1,0 +1,13 @@
+services:
+  mellanox-mft:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    privileged: true
+    network_mode: host
+    volumes:
+      - /dev:/dev
+      - /sys:/sys
+      - .:/work
+    stdin_open: true
+    tty: true

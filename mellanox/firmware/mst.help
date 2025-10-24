@@ -1,0 +1,4 @@
+Usage:
+    /usr/sbin/mst {start|stop|status|remote|server|restart|save|load|rm|add|help|version|gearbox|cable}
+
+Type "/usr/sbin/mst help" for detailed help
